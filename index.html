@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Ninjnotdev</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a1a 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            border-bottom: 1px solid #333;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #00ff88;
+            text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+        }
+        
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            color: #f8f8f8;
+        }
+        
+        .subtitle {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+        
+        .payment-section {
+            background: #1a1a1a;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #00ff88;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-title i {
+            margin-right: 10px;
+        }
+        
+        .payment-methods {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+        
+        @media (min-width: 768px) {
+            .payment-methods {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .payment-method {
+            background: #252525;
+            border-radius: 10px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .payment-method:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 255, 136, 0.2);
+        }
+        
+        .payment-icon {
+            width: 50px;
+            height: 50px;
+            background: #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .dana { color: #00d3ff; }
+        .ovo { color: #673ab7; }
+        .gopay { color: #00aa13; }
+        
+        .payment-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        
+        .payment-info p {
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+        
+        .social-section {
+            background: #1a1a1a;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .social-links {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+        
+        @media (min-width: 768px) {
+            .social-links {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        
+        .social-link {
+            background: #252525;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .social-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 150, 255, 0.2);
+        }
+        
+        .social-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .whatsapp { color: #25d366; }
+        .telegram { color: #0088cc; }
+        .testimoni { color: #ffcc00; }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .highlight {
+            color: #00ff88;
+            font-weight: bold;
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h1>PAYMENT BY <span class="highlight">NINJANOTDEV</span></h1>
+            <p class="subtitle">Lakukan pembayaran dengan metode di bawah ini</p>
+        </header>
+        
+        <section class="payment-section">
+            <h2 class="section-title"><i class="fas fa-money-bill-wave"></i> Metode Pembayaran</h2>
+            
+            <div class="payment-methods">
+                <div class="payment-method pulse">
+                    <div class="payment-icon">
+                        <i class="fab fa-d-and-b dana"></i>
+                    </div>
+                    <div class="payment-info">
+                        <h3>DANA</h3>
+                        <p>082332466808</p>
+                        <p>a.n Fahri</p>
+                    </div>
+                </div>
+                
+                <div class="payment-method pulse">
+                    <div class="payment-icon">
+                        <i class="fas fa-mobile-alt ovo"></i>
+                    </div>
+                    <div class="payment-info">
+                        <h3>OVO</h3>
+                        <p>082332466808</p>
+                        <p>a.n Fahri</p>
+                    </div>
+                </div>
+                
+                <div class="payment-method pulse">
+                    <div class="payment-icon">
+                        <i class="fas fa-wallet gopay"></i>
+                    </div>
+                    <div class="payment-info">
+                        <h3>GOPAY</h3>
+                        <p>082332466808</p>
+                        <p>a.n Fahri</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="social-section">
+            <h2 class="section-title"><i class="fas fa-comments"></i> Hubungi Kami</h2>
+            
+            <div class="social-links">
+                <a href="https://wa.me/6282332466808" class="social-link" target="_blank">
+                    <div class="social-icon">
+                        <i class="fab fa-whatsapp whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Kirim pesan langsung</p>
+                </a>
+                
+                <a href="https://t.me/ninjacomebavk" class="social-link" target="_blank">
+                    <div class="social-icon">
+                        <i class="fab fa-telegram telegram"></i>
+                    </div>
+                    <h3>Telegram</h3>
+                    <p>Hubungi via Telegram</p>
+                </a>
+                
+                <a href="https://whatsapp.com/channel/0029VbBMHfzBadmZ7oyJL12F" class="social-link" target="_blank">
+                    <div class="social-icon">
+                        <i class="fas fa-star testimoni"></i>
+                    </div>
+                    <h3>Testimoni</h3>
+                    <p>Lihat testimoni pengguna</p>
+                </a>
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2023 Ninjanotdev Payment. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Animasi untuk elemen payment
+        document.querySelectorAll('.payment-method').forEach(item => {
+            item.addEventListener('click', function() {
+                const text = this.querySelector('p').innerText;
+                navigator.clipboard.writeText(text).then(() => {
+                    const original = this.querySelector('h3').innerText;
+                    this.querySelector('h3').innerText = 'Tersalin!';
+                    setTimeout(() => {
+                        this.querySelector('h3').innerText = original;
+                    }, 2000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
